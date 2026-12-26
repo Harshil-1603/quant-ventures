@@ -1,6 +1,16 @@
 # Quant Ventures
 
-A workspace for quantitative finance research, from quick market-data explorations to signal tests, backtests, and risk analysis.
+This is my trial space for testing quantitative trading strategies in Indian markets. Follow along as I share what I tried, what worked in testing, and what didn’t. Anyone is welcome to contribute and use the findings.
+
+## Findings
+
+I’ll post a short summary of each experiment here, with links to the full write-up, code, and reproduction steps when available.
+
+No findings published yet.
+
+## Contribute
+
+Open an issue to suggest a strategy, ask a question, or discuss a result. To share an experiment, improve a backtest, or reproduce a finding, open a pull request.
 
 ## Start an experiment
 
